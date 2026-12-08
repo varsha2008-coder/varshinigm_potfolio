@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varshini | Creative Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#09090d;color:#fff;
+ font-family:Arial,sans-serif;
+}
+nav{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:24px 8%;
+ position:sticky;top:0;background:#09090dee;
+ z-index:10;
+}
+.logo{font-size:24px;font-weight:bold;color:#c5a6ff}
+nav a{color:white;text-decoration:none;margin-left:20px}
+.hero{
+ min-height:85vh;display:flex;flex-direction:column;
+ justify-content:center;padding:70px 10%;
+ background:radial-gradient(circle at 80% 40%,#35205c,#09090d 55%);
+}
+.hero p{color:#c5a6ff;letter-spacing:4px}
+.hero h1{font-size:clamp(45px,8vw,90px);margin:20px 0}
+.hero h2{color:#c5a6ff;font-size:25px}
+.btn{
+ display:inline-block;margin-top:30px;padding:14px 28px;
+ background:#a77aff;color:#09090d;text-decoration:none;
+ border-radius:30px;font-weight:bold;width:max-content;
+}
+section{padding:80px 10%}
+h2.title{font-size:38px;margin-bottom:30px}
+.about{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:40px;align-items:center;
+}
+.profile{
+ width:100%;max-width:320px;height:350px;
+ object-fit:cover;border-radius:25px;
+ background:#24202e;
+}
+.about p,.project p{color:#bbb;line-height:1.8}
+.projects{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+.project{
+ background:#17151f;border:1px solid #30283c;
+ border-radius:18px;padding:25px;
+ transition:.3s;
+}
+.project:hover{transform:translateY(-8px);border-color:#a77aff}
+.project h3{margin-bottom:12px;color:#c5a6ff}
+.project a{color:#c5a6ff;text-decoration:none}
+.contact{text-align:center;background:#17151f}
+footer{text-align:center;padding:25px;color:#888}
+@media(max-width:700px){
+ nav{flex-wrap:wrap;gap:15px}
+ nav a{margin-left:8px;font-size:13px}
+ .about{grid-template-columns:1fr}
+ .projects{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">VARSHINI.</div>
+ <div>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<div class="hero" id="home">
+ <p>WELCOME TO MY CREATIVE WORLD</p>
+ <h1>Hi, I'm Varshini.</h1>
+ <h2>Creative Editor | Designer</h2>
+ <a href="#projects" class="btn">Explore My Work ↗</a>
+</div>
+
+<section id="about">
+ <h2 class="title">About Me</h2>
+ <div class="about">
+  <img class="profile" src="images/profile.jpg" alt="Varshini profile photo">
+  <div>
+   <h2>I'm Varshini</h2>
+   <p>I'm a creative editor passionate about creating beautiful visual experiences. Welcome to my portfolio!</p>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <h2 class="title">My Creative Projects</h2>
+ <div class="projects">
+  <div class="project"><h3>Project 01</h3><p>My creative work and design.</p><a href="projects/project1.html">View Project ↗</a></div>
+  <div class="project"><h3>Project 02</h3><p>My creative work and design.</p><a href="projects/project2.html">View Project ↗</a></div>
+  <div class="project"><h3>Project 03</h3><p>My creative work and design.</p><a href="projects/project3.html">View Project ↗</a></div>
+  <div class="project"><h3>Project 04</h3><p>My creative work and design.</p><a href="projects/project4.html">View Project ↗</a></div>
+  <div class="project"><h3>Project 05</h3><p>My creative work and design.</p><a href="projects/project5.html">View Project ↗</a></div>
+  <div class="project"><h3>Project 06</h3><p>My creative work and design.</p><a href="projects/project6.html">View Project ↗</a></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="title">Let's Work Together</h2>
+ <p>Have a creative project in mind? Contact me!</p>
+ <a href="mailto:yourmail@example.com" class="btn">Email Me ↗</a>
+</section>
+
+<footer>© 2026 Varshini | Creative Portfolio</footer>
+</body>
+</html>
