@@ -3,297 +3,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Varshini | Video Editor Portfolio</title>
-
+<meta name="theme-color" content="#090713">
+<title>Varshini | Video Editor & Creative Portfolio</title>
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: #09090d;
-  color: white;
-  font-family: Arial, sans-serif;
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 22px 8%;
-  position: sticky;
-  top: 0;
-  background: #09090df2;
-  z-index: 10;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #c5a6ff;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-}
-
-.hero {
-  min-height: 85vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 70px 10%;
-  background: radial-gradient(circle at 80% 40%, #48236e, #09090d 60%);
-}
-
-.hero p {
-  color: #c5a6ff;
-  letter-spacing: 4px;
-}
-
-.hero h1 {
-  font-size: clamp(45px, 8vw, 90px);
-  margin: 20px 0;
-}
-
-.hero h2 {
-  color: #c5a6ff;
-  font-size: 25px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 14px 28px;
-  background: #a77aff;
-  color: #09090d;
-  text-decoration: none;
-  border-radius: 30px;
-  font-weight: bold;
-  width: max-content;
-}
-
-section { padding: 80px 10%; }
-
-h2.title {
-  font-size: 38px;
-  margin-bottom: 30px;
-}
-
-.about {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.profile {
-  width: 100%;
-  max-width: 320px;
-  height: 350px;
-  object-fit: cover;
-  border-radius: 25px;
-}
-
-.about p, .project p {
-  color: #bbb;
-  line-height: 1.8;
-}
-
-.projects {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.project {
-  background: #17151f;
-  border: 1px solid #30283c;
-  border-radius: 18px;
-  padding: 16px;
-  transition: .3s;
-  overflow: hidden;
-}
-
-.project:hover {
-  transform: translateY(-7px);
-  border-color: #a77aff;
-}
-
-.project h3 {
-  color: #c5a6ff;
-  margin: 15px 0 8px;
-}
-
-.project p {
-  font-size: 14px;
-}
-
-.video-frame {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: 12px;
-  background: #000;
-}
-
-.contact {
-  text-align: center;
-  background: #17151f;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #888;
-}
-
-@media(max-width: 850px) {
-  .projects {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media(max-width: 600px) {
-  nav {
-    flex-wrap: wrap;
-    gap: 15px;
-  }
-
-  nav a {
-    margin-left: 8px;
-    font-size: 13px;
-  }
-
-  .about, .projects {
-    grid-template-columns: 1fr;
-  }
-
-  section { padding: 60px 7%; }
-}
+:root{--bg:#090713;--panel:#151126;--purple:#a855f7;--pink:#ec4899;--cyan:#67e8f9;--text:#f8f5ff;--muted:#b9b1ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#29134a 0,transparent 30%),radial-gradient(circle at 90% 45%,#151b3d 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+nav,.section,header,footer{position:relative;z-index:1}nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 7%;background:#090713d9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12;z-index:5}
+.logo{font-weight:900;letter-spacing:2px;color:#e9c8ff}.logo span{color:var(--pink)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.92rem}nav a:hover{color:white}
+header{min-height:76vh;display:grid;place-items:center;text-align:center;padding:80px 20px 65px;overflow:hidden}
+.hero-kicker{color:var(--cyan);letter-spacing:4px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,8vw,6.2rem);margin:18px 0 10px;line-height:1.02;text-shadow:0 0 28px #a855f766}.gradient{background:linear-gradient(90deg,#fff,#d8a5ff,#ff8acb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:650px;color:var(--muted);font-size:1.08rem;line-height:1.7;margin:20px auto 28px}.btn{display:inline-block;border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(100deg,var(--purple),var(--pink));color:white;text-decoration:none;font-weight:700;cursor:pointer;box-shadow:0 0 25px #a855f755;transition:.25s}.btn:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 0 35px #ec489988}
+.section{padding:70px 7%;max-width:1250px;margin:auto}.eyebrow{color:var(--cyan);letter-spacing:3px;text-transform:uppercase;font-size:.75rem}.section h2{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 28px}.about-grid{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:35px;align-items:center}.profile-frame{padding:7px;border-radius:28px;background:linear-gradient(135deg,var(--purple),var(--pink),var(--cyan));box-shadow:0 0 35px #a855f744;animation:float 5s ease-in-out infinite}.profile-frame img{width:100%;height:320px;object-fit:cover;border-radius:23px;display:block;background:#211632}.about-copy,.glass{background:#ffffff09;border:1px solid #ffffff19;border-radius:24px;padding:28px;backdrop-filter:blur(12px)}.about-copy p{color:var(--muted);line-height:1.8}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid #c084fc66;border-radius:99px;padding:8px 13px;color:#e9d5ff;font-size:.85rem}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{position:relative;min-height:210px;border:1px solid #ffffff20;border-radius:22px;padding:24px;text-align:left;color:white;background:linear-gradient(145deg,#25143e,#111326);overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s;isolation:isolate}.project:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#c084fc66,transparent 70%);right:-55px;top:-70px;z-index:-1}.project:hover{transform:translateY(-8px);border-color:#d8a5ff;box-shadow:0 12px 35px #a855f733}.project .num{font-size:.8rem;color:var(--cyan);letter-spacing:2px}.project h3{font-size:1.4rem;margin:16px 0 8px}.project p{color:var(--muted);line-height:1.5}.play{display:inline-block;margin-top:10px;color:#f0abfc;font-weight:bold}
+#videoModal{position:fixed;inset:0;background:#05030def;display:none;place-items:center;z-index:20;padding:18px}#videoModal.show{display:grid;animation:fade .3s}#videoBox{width:min(100%,1000px);position:relative;background:#100c1d;border:1px solid #c084fc;border-radius:20px;padding:14px;box-shadow:0 0 70px #a855f766;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}#videoBox video,#videoBox iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}#closeVideo{position:absolute;right:9px;top:-48px;background:#fff;color:#111;border:0;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer}.burst{position:fixed;left:50%;top:50%;width:12px;height:12px;border-radius:50%;background:#f0abfc;pointer-events:none;z-index:21;animation:burst .55s ease-out forwards}
+.chat-launch{position:fixed;right:22px;bottom:22px;z-index:10;border:0;border-radius:50%;width:62px;height:62px;background:linear-gradient(135deg,var(--purple),var(--pink));color:white;font-size:26px;cursor:pointer;box-shadow:0 0 28px #a855f777}.chat{position:fixed;right:22px;bottom:96px;width:min(350px,calc(100vw - 30px));height:440px;z-index:10;background:#130f22;border:1px solid #b56cff88;border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 0 35px #a855f755}.chat.open{display:flex;animation:pop .25s}.chat-head{padding:16px;background:linear-gradient(100deg,#602b91,#9d367e);font-weight:bold}.chat-body{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:14px;max-width:90%;font-size:.9rem;line-height:1.45}.bot{background:#28203c;align-self:flex-start}.user{background:#7139a1;align-self:flex-end}.chat-form{display:flex;padding:10px;gap:7px;border-top:1px solid #ffffff1a}.chat-form input{min-width:0;flex:1;background:#090713;color:white;border:1px solid #ffffff33;border-radius:99px;padding:11px}.chat-form button{border:0;border-radius:99px;background:var(--purple);color:white;padding:0 14px;cursor:pointer}
+.game-wrap{display:grid;grid-template-columns:1fr 240px;gap:25px;align-items:center}.game-board{width:min(100%,520px);aspect-ratio:1;background:#080d17;border:1px solid #a855f7;border-radius:15px;box-shadow:0 0 30px #a855f733;touch-action:none}.game-info{color:var(--muted);line-height:1.7}.game-info strong{color:white}.game-controls{display:grid;grid-template-columns:repeat(3,48px);gap:6px;margin-top:15px}.game-controls button{height:42px;border:1px solid #a855f777;background:#241638;color:white;border-radius:10px;font-size:18px}.game-controls button:nth-child(1){grid-column:2}.game-controls button:nth-child(2){grid-column:1;grid-row:2}.game-controls button:nth-child(3){grid-column:2;grid-row:2}.game-controls button:nth-child(4){grid-column:3;grid-row:2}
+footer{text-align:center;padding:50px 20px 70px;color:var(--muted);border-top:1px solid #ffffff12}footer h2{color:white}footer a{color:#e9c8ff}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@keyframes float{50%{transform:translateY(-10px)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{transform:scale(.55);opacity:0}to{transform:scale(1);opacity:1}}@keyframes burst{to{transform:scale(35);opacity:0}}
+@media(max-width:800px){nav{padding:14px 5%}nav a{margin-left:10px;font-size:.8rem}.about-grid{grid-template-columns:1fr}.profile-frame{max-width:240px}.projects{grid-template-columns:1fr 1fr}.game-wrap{grid-template-columns:1fr}.game-info{max-width:520px}}
+@media(max-width:520px){nav{flex-wrap:wrap;gap:12px}nav div:last-child{width:100%;display:flex;justify-content:space-between}nav a{margin:0}.projects{grid-template-columns:1fr}.section{padding:55px 6%}.project{min-height:175px}}
 </style>
 </head>
-
 <body>
-
-<nav>
-  <div class="logo">VARSHINI.</div>
-  <div>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
-<div class="hero" id="home">
-  <p>WELCOME TO MY CREATIVE WORLD</p>
-  <h1>Hi, I'm Varshini.</h1>
-  <h2>Video Editor | Creative Artist</h2>
-  <a href="#projects" class="btn">Explore My Work ↗</a>
-</div>
-
-<section id="about">
-  <h2 class="title">About Me</h2>
-
-  <div class="about">
-    <img class="profile" src="profile.jpeg"
-         alt="Varshini profile photo">
-
-    <div>
-      <h2>I'm Varshini</h2>
-      <p>
-        I'm a passionate video editor who loves
-        transforming creative ideas into engaging
-        visual stories. Welcome to my portfolio!
-      </p>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <h2 class="title">My Video Projects</h2>
-
-  <div class="projects">
-
-    <div class="project">
-      <video class="video-frame" controls preload="metadata">
-        <source src="project1.mp4" type="video/mp4">
-        Your browser does not support video.
-      </video>
-      <h3>Project 01</h3>
-      <p>Creative video editing work.</p>
-    </div>
-
-    <div class="project">
-      <video class="video-frame" controls preload="metadata">
-        <source src="project2.mp4" type="video/mp4">
-        Your browser does not support video.
-      </video>
-      <h3>Project 02</h3>
-      <p>Creative video editing work.</p>
-    </div>
-
-    <div class="project">
-      <iframe class="video-frame"
-        src="https://www.youtube-nocookie.com/embed/LB4Ld54Sg1M"
-        title="Project 03"
-        allowfullscreen>
-      </iframe>
-      <h3>Project 03</h3>
-      <p>Video editing showcase.</p>
-    </div>
-
-    <div class="project">
-      <iframe class="video-frame"
-        src="https://www.youtube-nocookie.com/embed/iv-gZHDrocs"
-        title="Project 04"
-        allowfullscreen>
-      </iframe>
-      <h3>Project 04</h3>
-      <p>Video editing showcase.</p>
-    </div>
-
-    <div class="project">
-      <iframe class="video-frame"
-        src="https://www.youtube-nocookie.com/embed/Agxm8gKRnnM"
-        title="Project 05"
-        allowfullscreen>
-      </iframe>
-      <h3>Project 05</h3>
-      <p>Video editing showcase.</p>
-    </div>
-
-    <div class="project">
-      <iframe class="video-frame"
-        src="https://www.youtube-nocookie.com/embed/uTHN7moHMYs"
-        title="Project 06"
-        allowfullscreen>
-      </iframe>
-      <h3>Project 06</h3>
-      <p>Video editing showcase.</p>
-    </div>
-
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <h2 class="title">Let's Work Together</h2>
-  <p>Have a creative project in mind? Contact me!</p>
-  <a href="mailto:yourmail@example.com" class="btn">
-    Email Me ↗
-  </a>
-</section>
-
-<footer>
-  © 2026 Varshini | Video Editor Portfolio
-</footer>
-
+<canvas id="particles"></canvas>
+<nav><div class="logo">VARSHINI<span>.</span></div><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#game">Let's Play</a><a href="#contact">Contact</a></div></nav>
+<header>
+ <div><div class="hero-kicker">VIDEO EDITOR · CREATIVE PORTFOLIO</div><h1>Ideas into <span class="gradient">Visual Stories.</span></h1><p>Hi, I'm Varshini. Welcome to my creative space — explore my video projects, learn a little about me, and let's create something together.</p><a class="btn" href="#projects">Explore My Projects ↓</a></div>
+</header>
+<section class="section reveal" id="about"><div class="eyebrow">A little introduction</div><h2>About Me</h2><div class="about-grid"><div class="profile-frame"><img src="profile.jpeg" alt="Varshini profile photo" onerror="this.style.display='none'"></div><div class="about-copy"><h3>Hey there! I'm Varshini ✨</h3><p>I'm a creative video editor who enjoys turning ideas and clips into engaging visual stories. Explore my work below, and use the chat button if you'd like to know more.</p><div class="chips"><span class="chip">Video Editing</span><span class="chip">Creative Storytelling</span><span class="chip">Transitions</span><span class="chip">Visual Effects</span></div><p style="font-size:.85rem">You can personalize this introduction later with your editing software, experience, and favourite editing style.</p></div></div></section>
+<section class="section reveal" id="projects"><div class="eyebrow">Selected work · 01—06</div><h2>My Video Projects</h2><p style="color:var(--muted);margin-top:-15px;margin-bottom:25px">Choose a project. Watch it expand into a cinematic player.</p><div class="projects">
+<button class="project" data-kind="file" data-src="project1.mp4"><span class="num">PROJECT 01</span><h3>Video Project 01</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="file" data-src="project2.mp4"><span class="num">PROJECT 02</span><h3>Video Project 02</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="LB4Ld54Sg1M"><span class="num">PROJECT 03</span><h3>Video Project 03</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="iv-gZHDrocs"><span class="num">PROJECT 04</span><h3>Video Project 04</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="Agxm8gKRnnM"><span class="num">PROJECT 05</span><h3>Video Project 05</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="uTHN7moHMYs"><span class="num">PROJECT 06</span><h3>Video Project 06</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+</div></section>
+<section class="section reveal" id="game"><div class="eyebrow">A little break</div><h2>Let's Work Together 🎮</h2><div class="glass game-wrap"><canvas class="game-board" id="gameCanvas" width="520" height="520" aria-label="Snake game"></canvas><div class="game-info"><h3>Neon Snake</h3><p>Eat the glowing balls, grow your snake, and beat your high score!</p><p>Score: <strong id="score">0</strong> &nbsp; Best: <strong id="best">0</strong></p><button class="btn" id="startGame">Start / Restart</button><div class="game-controls"><button data-dir="up">▲</button><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div><p style="font-size:.82rem">Laptop: use arrow keys or WASD. Mobile: use the direction buttons.</p><p id="gameMessage">Press Start to play.</p></div></div></section>
+<footer id="contact"><div class="eyebrow">Have a project in mind?</div><h2>Let's Create Together.</h2><p>I'd love to hear about your ideas.</p><a class="btn" href="mailto:yourmail@example.com">Contact Me</a><p style="font-size:.78rem;margin-top:25px">Replace yourmail@example.com with your email address before publishing.</p></footer>
+<div id="videoModal" role="dialog" aria-modal="true" aria-label="Project video"><div id="videoBox"><button id="closeVideo" aria-label="Close video">×</button><div id="videoContent"></div></div></div>
+<button class="chat-launch" id="chatLaunch" aria-label="Open chatbot">✦</button>
+<div class="chat" id="chat"><div class="chat-head">Varshini's Portfolio Assistant <span style="float:right;cursor:pointer" id="chatClose">×</span></div><div class="chat-body" id="chatBody"><div class="msg bot">Hi! I'm the portfolio assistant. Ask me about Varshini's portfolio, projects, or how to get in touch. ✨</div></div><form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask me something..." autocomplete="off"><button>Send</button></form></div>
+<script>
+// Floating particles
+const pc=document.getElementById('particles'),pctx=pc.getContext('2d');let dots=[];
+function resizeP(){pc.width=innerWidth;pc.height=innerHeight;dots=Array.from({length:65},()=>({x:Math.random()*pc.width,y:Math.random()*pc.height,r:Math.random()*2+0.5,v:Math.random()*.45+.12}))}
+function drawP(){pctx.clearRect(0,0,pc.width,pc.height);dots.forEach(d=>{d.y-=d.v;if(d.y<0){d.y=pc.height;d.x=Math.random()*pc.width}pctx.beginPath();pctx.arc(d.x,d.y,d.r,0,Math.PI*2);pctx.fillStyle='rgba(210,160,255,.7)';pctx.fill()});requestAnimationFrame(drawP)}addEventListener('resize',resizeP);resizeP();drawP();
+// Scroll reveal
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// Video explosion modal
+const modal=document.getElementById('videoModal'),content=document.getElementById('videoContent');
+document.querySelectorAll('.project').forEach(card=>card.addEventListener('click',()=>{const burst=document.createElement('div');burst.className='burst';document.body.appendChild(burst);setTimeout(()=>burst.remove(),600);const kind=card.dataset.kind,src=card.dataset.src;content.innerHTML=kind==='file'?`<video controls autoplay playsinline src="${src}">Your browser does not support video.</video>`:`<iframe src="https://www.youtube-nocookie.com/embed/${src}?autoplay=1&rel=0" title="Project video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;modal.classList.add('show')}));
+function closeVideo(){modal.classList.remove('show');content.innerHTML=''}document.getElementById('closeVideo').onclick=closeVideo;modal.addEventListener('click',e=>{if(e.target===modal)closeVideo()});addEventListener('keydown',e=>{if(e.key==='Escape')closeVideo()});
+// FAQ chatbot (offline scripted replies; not an AI service)
+const chat=document.getElementById('chat'),chatBody=document.getElementById('chatBody');document.getElementById('chatLaunch').onclick=()=>chat.classList.toggle('open');document.getElementById('chatClose').onclick=()=>chat.classList.remove('open');
+function reply(q){q=q.toLowerCase();if(q.includes('project')||q.includes('work')||q.includes('video'))return 'You can explore all six projects in the My Video Projects section. Select a project card to play its video.';if(q.includes('about')||q.includes('who')||q.includes('varshini'))return "Varshini is a creative video editor. This portfolio is a place to explore her work and creative interests.";if(q.includes('skill')||q.includes('edit'))return 'The About Me section highlights video editing, creative storytelling, transitions and visual effects. More details can be added to the profile.';if(q.includes('contact')||q.includes('email')||q.includes('hire'))return 'Please use the Contact Me button at the bottom of the portfolio to get in touch.';return "Thanks for your question! I can answer about the portfolio, projects, editing skills, and contact details. For anything else, please use the Contact Me section."}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;const u=document.createElement('div');u.className='msg user';u.textContent=q;chatBody.appendChild(u);const b=document.createElement('div');b.className='msg bot';b.textContent=reply(q);chatBody.appendChild(b);input.value='';chatBody.scrollTop=chatBody.scrollHeight});
+// Snake game
+const gc=document.getElementById('gameCanvas'),g=gc.getContext('2d'),N=20,C=26;let snake,food,dir,nextDir,score,running=false,loop=null,best=Number(localStorage.getItem('varshiniSnakeBest')||0);document.getElementById('best').textContent=best;
+function placeFood(){do{food={x:Math.floor(Math.random()*N),y:Math.floor(Math.random()*N)}}while(snake.some(s=>s.x===food.x&&s.y===food.y))}
+function resetGame(){snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];dir={x:1,y:0};nextDir=dir;score=0;document.getElementById('score').textContent=score;placeFood();running=true;document.getElementById('gameMessage').textContent='Go! Eat the glowing balls.';if(loop)clearInterval(loop);loop=setInterval(tick,115);paint()}
+function paint(){g.fillStyle='#080d17';g.fillRect(0,0,520,520);g.strokeStyle='#172238';g.lineWidth=1;for(let i=0;i<=N;i++){g.beginPath();g.moveTo(i*C,0);g.lineTo(i*C,520);g.stroke();g.beginPath();g.moveTo(0,i*C);g.lineTo(520,i*C);g.stroke()}if(food){g.shadowBlur=18;g.shadowColor='#f472b6';g.fillStyle='#f472b6';g.beginPath();g.arc(food.x*C+C/2,food.y*C+C/2,9,0,Math.PI*2);g.fill()}snake.forEach((s,i)=>{g.shadowBlur=14;g.shadowColor=i?'#a855f7':'#67e8f9';g.fillStyle=i?'#a855f7':'#67e8f9';g.beginPath();g.roundRect(s.x*C+3,s.y*C+3,C-6,C-6,7);g.fill()});g.shadowBlur=0}
+function tick(){dir=nextDir;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};if(head.x<0||head.y<0||head.x>=N||head.y>=N||snake.some((s,i)=>i>0&&s.x===head.x&&s.y===head.y)){running=false;clearInterval(loop);document.getElementById('gameMessage').textContent='Game over! Press Start / Restart to play again.';return}snake.unshift(head);if(head.x===food.x&&head.y===food.y){score++;document.getElementById('score').textContent=score;if(score>best){best=score;localStorage.setItem('varshiniSnakeBest',best);document.getElementById('best').textContent=best}placeFood()}else snake.pop();paint()}
+function setDir(d){const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};const n=map[d];if(n&&!(n.x===-dir.x&&n.y===-dir.y))nextDir=n}
+document.getElementById('startGame').onclick=resetGame;document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>setDir(b.dataset.dir));addEventListener('keydown',e=>{const m={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};if(m[e.key]){setDir(m[e.key]);if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault()}});snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];food={x:14,y:10};paint();
+</script>
 </body>
-</html>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090713">
+<title>Varshini | Video Editor & Creative Portfolio</title>
+<style>
+:root{--bg:#090713;--panel:#151126;--purple:#a855f7;--pink:#ec4899;--cyan:#67e8f9;--text:#f8f5ff;--muted:#b9b1ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#29134a 0,transparent 30%),radial-gradient(circle at 90% 45%,#151b3d 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+nav,.section,header,footer{position:relative;z-index:1}nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 7%;background:#090713d9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12;z-index:5}
+.logo{font-weight:900;letter-spacing:2px;color:#e9c8ff}.logo span{color:var(--pink)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.92rem}nav a:hover{color:white}
+header{min-height:76vh;display:grid;place-items:center;text-align:center;padding:80px 20px 65px;overflow:hidden}
+.hero-kicker{color:var(--cyan);letter-spacing:4px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,8vw,6.2rem);margin:18px 0 10px;line-height:1.02;text-shadow:0 0 28px #a855f766}.gradient{background:linear-gradient(90deg,#fff,#d8a5ff,#ff8acb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:650px;color:var(--muted);font-size:1.08rem;line-height:1.7;margin:20px auto 28px}.btn{display:inline-block;border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(100deg,var(--purple),var(--pink));color:white;text-decoration:none;font-weight:700;cursor:pointer;box-shadow:0 0 25px #a855f755;transition:.25s}.btn:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 0 35px #ec489988}
+.section{padding:70px 7%;max-width:1250px;margin:auto}.eyebrow{color:var(--cyan);letter-spacing:3px;text-transform:uppercase;font-size:.75rem}.section h2{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 28px}.about-grid{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:35px;align-items:center}.profile-frame{padding:7px;border-radius:28px;background:linear-gradient(135deg,var(--purple),var(--pink),var(--cyan));box-shadow:0 0 35px #a855f744;animation:float 5s ease-in-out infinite}.profile-frame img{width:100%;height:320px;object-fit:cover;border-radius:23px;display:block;background:#211632}.about-copy,.glass{background:#ffffff09;border:1px solid #ffffff19;border-radius:24px;padding:28px;backdrop-filter:blur(12px)}.about-copy p{color:var(--muted);line-height:1.8}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid #c084fc66;border-radius:99px;padding:8px 13px;color:#e9d5ff;font-size:.85rem}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{position:relative;min-height:210px;border:1px solid #ffffff20;border-radius:22px;padding:24px;text-align:left;color:white;background:linear-gradient(145deg,#25143e,#111326);overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s;isolation:isolate}.project:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#c084fc66,transparent 70%);right:-55px;top:-70px;z-index:-1}.project:hover{transform:translateY(-8px);border-color:#d8a5ff;box-shadow:0 12px 35px #a855f733}.project .num{font-size:.8rem;color:var(--cyan);letter-spacing:2px}.project h3{font-size:1.4rem;margin:16px 0 8px}.project p{color:var(--muted);line-height:1.5}.play{display:inline-block;margin-top:10px;color:#f0abfc;font-weight:bold}
+#videoModal{position:fixed;inset:0;background:#05030def;display:none;place-items:center;z-index:20;padding:18px}#videoModal.show{display:grid;animation:fade .3s}#videoBox{width:min(100%,1000px);position:relative;background:#100c1d;border:1px solid #c084fc;border-radius:20px;padding:14px;box-shadow:0 0 70px #a855f766;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}#videoBox video,#videoBox iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}#closeVideo{position:absolute;right:9px;top:-48px;background:#fff;color:#111;border:0;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer}.burst{position:fixed;left:50%;top:50%;width:12px;height:12px;border-radius:50%;background:#f0abfc;pointer-events:none;z-index:21;animation:burst .55s ease-out forwards}
+.chat-launch{position:fixed;right:22px;bottom:22px;z-index:10;border:0;border-radius:50%;width:62px;height:62px;background:linear-gradient(135deg,var(--purple),var(--pink));color:white;font-size:26px;cursor:pointer;box-shadow:0 0 28px #a855f777}.chat{position:fixed;right:22px;bottom:96px;width:min(350px,calc(100vw - 30px));height:440px;z-index:10;background:#130f22;border:1px solid #b56cff88;border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 0 35px #a855f755}.chat.open{display:flex;animation:pop .25s}.chat-head{padding:16px;background:linear-gradient(100deg,#602b91,#9d367e);font-weight:bold}.chat-body{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:14px;max-width:90%;font-size:.9rem;line-height:1.45}.bot{background:#28203c;align-self:flex-start}.user{background:#7139a1;align-self:flex-end}.chat-form{display:flex;padding:10px;gap:7px;border-top:1px solid #ffffff1a}.chat-form input{min-width:0;flex:1;background:#090713;color:white;border:1px solid #ffffff33;border-radius:99px;padding:11px}.chat-form button{border:0;border-radius:99px;background:var(--purple);color:white;padding:0 14px;cursor:pointer}
+.game-wrap{display:grid;grid-template-columns:1fr 240px;gap:25px;align-items:center}.game-board{width:min(100%,520px);aspect-ratio:1;background:#080d17;border:1px solid #a855f7;border-radius:15px;box-shadow:0 0 30px #a855f733;touch-action:none}.game-info{color:var(--muted);line-height:1.7}.game-info strong{color:white}.game-controls{display:grid;grid-template-columns:repeat(3,48px);gap:6px;margin-top:15px}.game-controls button{height:42px;border:1px solid #a855f777;background:#241638;color:white;border-radius:10px;font-size:18px}.game-controls button:nth-child(1){grid-column:2}.game-controls button:nth-child(2){grid-column:1;grid-row:2}.game-controls button:nth-child(3){grid-column:2;grid-row:2}.game-controls button:nth-child(4){grid-column:3;grid-row:2}
+footer{text-align:center;padding:50px 20px 70px;color:var(--muted);border-top:1px solid #ffffff12}footer h2{color:white}footer a{color:#e9c8ff}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@keyframes float{50%{transform:translateY(-10px)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{transform:scale(.55);opacity:0}to{transform:scale(1);opacity:1}}@keyframes burst{to{transform:scale(35);opacity:0}}
+@media(max-width:800px){nav{padding:14px 5%}nav a{margin-left:10px;font-size:.8rem}.about-grid{grid-template-columns:1fr}.profile-frame{max-width:240px}.projects{grid-template-columns:1fr 1fr}.game-wrap{grid-template-columns:1fr}.game-info{max-width:520px}}
+@media(max-width:520px){nav{flex-wrap:wrap;gap:12px}nav div:last-child{width:100%;display:flex;justify-content:space-between}nav a{margin:0}.projects{grid-template-columns:1fr}.section{padding:55px 6%}.project{min-height:175px}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<nav><div class="logo">VARSHINI<span>.</span></div><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#game">Let's Play</a><a href="#contact">Contact</a></div></nav>
+<header>
+ <div><div class="hero-kicker">VIDEO EDITOR · CREATIVE PORTFOLIO</div><h1>Ideas into <span class="gradient">Visual Stories.</span></h1><p>Hi, I'm Varshini. Welcome to my creative space — explore my video projects, learn a little about me, and let's create something together.</p><a class="btn" href="#projects">Explore My Projects ↓</a></div>
+</header>
+<section class="section reveal" id="about"><div class="eyebrow">A little introduction</div><h2>About Me</h2><div class="about-grid"><div class="profile-frame"><img src="profile.jpeg" alt="Varshini profile photo" onerror="this.style.display='none'"></div><div class="about-copy"><h3>Hey there! I'm Varshini ✨</h3><p>I'm a creative video editor who enjoys turning ideas and clips into engaging visual stories. Explore my work below, and use the chat button if you'd like to know more.</p><div class="chips"><span class="chip">Video Editing</span><span class="chip">Creative Storytelling</span><span class="chip">Transitions</span><span class="chip">Visual Effects</span></div><p style="font-size:.85rem">You can personalize this introduction later with your editing software, experience, and favourite editing style.</p></div></div></section>
+<section class="section reveal" id="projects"><div class="eyebrow">Selected work · 01—06</div><h2>My Video Projects</h2><p style="color:var(--muted);margin-top:-15px;margin-bottom:25px">Choose a project. Watch it expand into a cinematic player.</p><div class="projects">
+<button class="project" data-kind="file" data-src="project1.mp4"><span class="num">PROJECT 01</span><h3>Video Project 01</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="file" data-src="project2.mp4"><span class="num">PROJECT 02</span><h3>Video Project 02</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="LB4Ld54Sg1M"><span class="num">PROJECT 03</span><h3>Video Project 03</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="iv-gZHDrocs"><span class="num">PROJECT 04</span><h3>Video Project 04</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="Agxm8gKRnnM"><span class="num">PROJECT 05</span><h3>Video Project 05</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="uTHN7moHMYs"><span class="num">PROJECT 06</span><h3>Video Project 06</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+</div></section>
+<section class="section reveal" id="game"><div class="eyebrow">A little break</div><h2>Let's Work Together 🎮</h2><div class="glass game-wrap"><canvas class="game-board" id="gameCanvas" width="520" height="520" aria-label="Snake game"></canvas><div class="game-info"><h3>Neon Snake</h3><p>Eat the glowing balls, grow your snake, and beat your high score!</p><p>Score: <strong id="score">0</strong> &nbsp; Best: <strong id="best">0</strong></p><button class="btn" id="startGame">Start / Restart</button><div class="game-controls"><button data-dir="up">▲</button><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div><p style="font-size:.82rem">Laptop: use arrow keys or WASD. Mobile: use the direction buttons.</p><p id="gameMessage">Press Start to play.</p></div></div></section>
+<footer id="contact"><div class="eyebrow">Have a project in mind?</div><h2>Let's Create Together.</h2><p>I'd love to hear about your ideas.</p><a class="btn" href="mailto:yourmail@example.com">Contact Me</a><p style="font-size:.78rem;margin-top:25px">Replace yourmail@example.com with your email address before publishing.</p></footer>
+<div id="videoModal" role="dialog" aria-modal="true" aria-label="Project video"><div id="videoBox"><button id="closeVideo" aria-label="Close video">×</button><div id="videoContent"></div></div></div>
+<button class="chat-launch" id="chatLaunch" aria-label="Open chatbot">✦</button>
+<div class="chat" id="chat"><div class="chat-head">Varshini's Portfolio Assistant <span style="float:right;cursor:pointer" id="chatClose">×</span></div><div class="chat-body" id="chatBody"><div class="msg bot">Hi! I'm the portfolio assistant. Ask me about Varshini's portfolio, projects, or how to get in touch. ✨</div></div><form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask me something..." autocomplete="off"><button>Send</button></form></div>
+<script>
+// Floating particles
+const pc=document.getElementById('particles'),pctx=pc.getContext('2d');let dots=[];
+function resizeP(){pc.width=innerWidth;pc.height=innerHeight;dots=Array.from({length:65},()=>({x:Math.random()*pc.width,y:Math.random()*pc.height,r:Math.random()*2+0.5,v:Math.random()*.45+.12}))}
+function drawP(){pctx.clearRect(0,0,pc.width,pc.height);dots.forEach(d=>{d.y-=d.v;if(d.y<0){d.y=pc.height;d.x=Math.random()*pc.width}pctx.beginPath();pctx.arc(d.x,d.y,d.r,0,Math.PI*2);pctx.fillStyle='rgba(210,160,255,.7)';pctx.fill()});requestAnimationFrame(drawP)}addEventListener('resize',resizeP);resizeP();drawP();
+// Scroll reveal
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// Video explosion modal
+const modal=document.getElementById('videoModal'),content=document.getElementById('videoContent');
+document.querySelectorAll('.project').forEach(card=>card.addEventListener('click',()=>{const burst=document.createElement('div');burst.className='burst';document.body.appendChild(burst);setTimeout(()=>burst.remove(),600);const kind=card.dataset.kind,src=card.dataset.src;content.innerHTML=kind==='file'?`<video controls autoplay playsinline src="${src}">Your browser does not support video.</video>`:`<iframe src="https://www.youtube-nocookie.com/embed/${src}?autoplay=1&rel=0" title="Project video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;modal.classList.add('show')}));
+function closeVideo(){modal.classList.remove('show');content.innerHTML=''}document.getElementById('closeVideo').onclick=closeVideo;modal.addEventListener('click',e=>{if(e.target===modal)closeVideo()});addEventListener('keydown',e=>{if(e.key==='Escape')closeVideo()});
+// FAQ chatbot (offline scripted replies; not an AI service)
+const chat=document.getElementById('chat'),chatBody=document.getElementById('chatBody');document.getElementById('chatLaunch').onclick=()=>chat.classList.toggle('open');document.getElementById('chatClose').onclick=()=>chat.classList.remove('open');
+function reply(q){q=q.toLowerCase();if(q.includes('project')||q.includes('work')||q.includes('video'))return 'You can explore all six projects in the My Video Projects section. Select a project card to play its video.';if(q.includes('about')||q.includes('who')||q.includes('varshini'))return "Varshini is a creative video editor. This portfolio is a place to explore her work and creative interests.";if(q.includes('skill')||q.includes('edit'))return 'The About Me section highlights video editing, creative storytelling, transitions and visual effects. More details can be added to the profile.';if(q.includes('contact')||q.includes('email')||q.includes('hire'))return 'Please use the Contact Me button at the bottom of the portfolio to get in touch.';return "Thanks for your question! I can answer about the portfolio, projects, editing skills, and contact details. For anything else, please use the Contact Me section."}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;const u=document.createElement('div');u.className='msg user';u.textContent=q;chatBody.appendChild(u);const b=document.createElement('div');b.className='msg bot';b.textContent=reply(q);chatBody.appendChild(b);input.value='';chatBody.scrollTop=chatBody.scrollHeight});
+// Snake game
+const gc=document.getElementById('gameCanvas'),g=gc.getContext('2d'),N=20,C=26;let snake,food,dir,nextDir,score,running=false,loop=null,best=Number(localStorage.getItem('varshiniSnakeBest')||0);document.getElementById('best').textContent=best;
+function placeFood(){do{food={x:Math.floor(Math.random()*N),y:Math.floor(Math.random()*N)}}while(snake.some(s=>s.x===food.x&&s.y===food.y))}
+function resetGame(){snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];dir={x:1,y:0};nextDir=dir;score=0;document.getElementById('score').textContent=score;placeFood();running=true;document.getElementById('gameMessage').textContent='Go! Eat the glowing balls.';if(loop)clearInterval(loop);loop=setInterval(tick,115);paint()}
+function paint(){g.fillStyle='#080d17';g.fillRect(0,0,520,520);g.strokeStyle='#172238';g.lineWidth=1;for(let i=0;i<=N;i++){g.beginPath();g.moveTo(i*C,0);g.lineTo(i*C,520);g.stroke();g.beginPath();g.moveTo(0,i*C);g.lineTo(520,i*C);g.stroke()}if(food){g.shadowBlur=18;g.shadowColor='#f472b6';g.fillStyle='#f472b6';g.beginPath();g.arc(food.x*C+C/2,food.y*C+C/2,9,0,Math.PI*2);g.fill()}snake.forEach((s,i)=>{g.shadowBlur=14;g.shadowColor=i?'#a855f7':'#67e8f9';g.fillStyle=i?'#a855f7':'#67e8f9';g.beginPath();g.roundRect(s.x*C+3,s.y*C+3,C-6,C-6,7);g.fill()});g.shadowBlur=0}
+function tick(){dir=nextDir;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};if(head.x<0||head.y<0||head.x>=N||head.y>=N||snake.some((s,i)=>i>0&&s.x===head.x&&s.y===head.y)){running=false;clearInterval(loop);document.getElementById('gameMessage').textContent='Game over! Press Start / Restart to play again.';return}snake.unshift(head);if(head.x===food.x&&head.y===food.y){score++;document.getElementById('score').textContent=score;if(score>best){best=score;localStorage.setItem('varshiniSnakeBest',best);document.getElementById('best').textContent=best}placeFood()}else snake.pop();paint()}
+function setDir(d){const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};const n=map[d];if(n&&!(n.x===-dir.x&&n.y===-dir.y))nextDir=n}
+document.getElementById('startGame').onclick=resetGame;document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>setDir(b.dataset.dir));addEventListener('keydown',e=>{const m={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};if(m[e.key]){setDir(m[e.key]);if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault()}});snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];food={x:14,y:10};paint();
+</script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090713">
+<title>Varshini | Video Editor & Creative Portfolio</title>
+<style>
+:root{--bg:#090713;--panel:#151126;--purple:#a855f7;--pink:#ec4899;--cyan:#67e8f9;--text:#f8f5ff;--muted:#b9b1ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 10%,#29134a 0,transparent 30%),radial-gradient(circle at 90% 45%,#151b3d 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+#particles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+nav,.section,header,footer{position:relative;z-index:1}nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:16px 7%;background:#090713d9;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12;z-index:5}
+.logo{font-weight:900;letter-spacing:2px;color:#e9c8ff}.logo span{color:var(--pink)}nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.92rem}nav a:hover{color:white}
+header{min-height:76vh;display:grid;place-items:center;text-align:center;padding:80px 20px 65px;overflow:hidden}
+.hero-kicker{color:var(--cyan);letter-spacing:4px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,8vw,6.2rem);margin:18px 0 10px;line-height:1.02;text-shadow:0 0 28px #a855f766}.gradient{background:linear-gradient(90deg,#fff,#d8a5ff,#ff8acb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:650px;color:var(--muted);font-size:1.08rem;line-height:1.7;margin:20px auto 28px}.btn{display:inline-block;border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(100deg,var(--purple),var(--pink));color:white;text-decoration:none;font-weight:700;cursor:pointer;box-shadow:0 0 25px #a855f755;transition:.25s}.btn:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 0 35px #ec489988}
+.section{padding:70px 7%;max-width:1250px;margin:auto}.eyebrow{color:var(--cyan);letter-spacing:3px;text-transform:uppercase;font-size:.75rem}.section h2{font-size:clamp(2rem,5vw,3.2rem);margin:10px 0 28px}.about-grid{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:35px;align-items:center}.profile-frame{padding:7px;border-radius:28px;background:linear-gradient(135deg,var(--purple),var(--pink),var(--cyan));box-shadow:0 0 35px #a855f744;animation:float 5s ease-in-out infinite}.profile-frame img{width:100%;height:320px;object-fit:cover;border-radius:23px;display:block;background:#211632}.about-copy,.glass{background:#ffffff09;border:1px solid #ffffff19;border-radius:24px;padding:28px;backdrop-filter:blur(12px)}.about-copy p{color:var(--muted);line-height:1.8}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.chip{border:1px solid #c084fc66;border-radius:99px;padding:8px 13px;color:#e9d5ff;font-size:.85rem}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project{position:relative;min-height:210px;border:1px solid #ffffff20;border-radius:22px;padding:24px;text-align:left;color:white;background:linear-gradient(145deg,#25143e,#111326);overflow:hidden;cursor:pointer;transition:transform .25s,border-color .25s;isolation:isolate}.project:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#c084fc66,transparent 70%);right:-55px;top:-70px;z-index:-1}.project:hover{transform:translateY(-8px);border-color:#d8a5ff;box-shadow:0 12px 35px #a855f733}.project .num{font-size:.8rem;color:var(--cyan);letter-spacing:2px}.project h3{font-size:1.4rem;margin:16px 0 8px}.project p{color:var(--muted);line-height:1.5}.play{display:inline-block;margin-top:10px;color:#f0abfc;font-weight:bold}
+#videoModal{position:fixed;inset:0;background:#05030def;display:none;place-items:center;z-index:20;padding:18px}#videoModal.show{display:grid;animation:fade .3s}#videoBox{width:min(100%,1000px);position:relative;background:#100c1d;border:1px solid #c084fc;border-radius:20px;padding:14px;box-shadow:0 0 70px #a855f766;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}#videoBox video,#videoBox iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}#closeVideo{position:absolute;right:9px;top:-48px;background:#fff;color:#111;border:0;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer}.burst{position:fixed;left:50%;top:50%;width:12px;height:12px;border-radius:50%;background:#f0abfc;pointer-events:none;z-index:21;animation:burst .55s ease-out forwards}
+.chat-launch{position:fixed;right:22px;bottom:22px;z-index:10;border:0;border-radius:50%;width:62px;height:62px;background:linear-gradient(135deg,var(--purple),var(--pink));color:white;font-size:26px;cursor:pointer;box-shadow:0 0 28px #a855f777}.chat{position:fixed;right:22px;bottom:96px;width:min(350px,calc(100vw - 30px));height:440px;z-index:10;background:#130f22;border:1px solid #b56cff88;border-radius:20px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 0 35px #a855f755}.chat.open{display:flex;animation:pop .25s}.chat-head{padding:16px;background:linear-gradient(100deg,#602b91,#9d367e);font-weight:bold}.chat-body{padding:14px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:10px}.msg{padding:10px 12px;border-radius:14px;max-width:90%;font-size:.9rem;line-height:1.45}.bot{background:#28203c;align-self:flex-start}.user{background:#7139a1;align-self:flex-end}.chat-form{display:flex;padding:10px;gap:7px;border-top:1px solid #ffffff1a}.chat-form input{min-width:0;flex:1;background:#090713;color:white;border:1px solid #ffffff33;border-radius:99px;padding:11px}.chat-form button{border:0;border-radius:99px;background:var(--purple);color:white;padding:0 14px;cursor:pointer}
+.game-wrap{display:grid;grid-template-columns:1fr 240px;gap:25px;align-items:center}.game-board{width:min(100%,520px);aspect-ratio:1;background:#080d17;border:1px solid #a855f7;border-radius:15px;box-shadow:0 0 30px #a855f733;touch-action:none}.game-info{color:var(--muted);line-height:1.7}.game-info strong{color:white}.game-controls{display:grid;grid-template-columns:repeat(3,48px);gap:6px;margin-top:15px}.game-controls button{height:42px;border:1px solid #a855f777;background:#241638;color:white;border-radius:10px;font-size:18px}.game-controls button:nth-child(1){grid-column:2}.game-controls button:nth-child(2){grid-column:1;grid-row:2}.game-controls button:nth-child(3){grid-column:2;grid-row:2}.game-controls button:nth-child(4){grid-column:3;grid-row:2}
+footer{text-align:center;padding:50px 20px 70px;color:var(--muted);border-top:1px solid #ffffff12}footer h2{color:white}footer a{color:#e9c8ff}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@keyframes float{50%{transform:translateY(-10px)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pop{from{transform:scale(.55);opacity:0}to{transform:scale(1);opacity:1}}@keyframes burst{to{transform:scale(35);opacity:0}}
+@media(max-width:800px){nav{padding:14px 5%}nav a{margin-left:10px;font-size:.8rem}.about-grid{grid-template-columns:1fr}.profile-frame{max-width:240px}.projects{grid-template-columns:1fr 1fr}.game-wrap{grid-template-columns:1fr}.game-info{max-width:520px}}
+@media(max-width:520px){nav{flex-wrap:wrap;gap:12px}nav div:last-child{width:100%;display:flex;justify-content:space-between}nav a{margin:0}.projects{grid-template-columns:1fr}.section{padding:55px 6%}.project{min-height:175px}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<nav><div class="logo">VARSHINI<span>.</span></div><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#game">Let's Play</a><a href="#contact">Contact</a></div></nav>
+<header>
+ <div><div class="hero-kicker">VIDEO EDITOR · CREATIVE PORTFOLIO</div><h1>Ideas into <span class="gradient">Visual Stories.</span></h1><p>Hi, I'm Varshini. Welcome to my creative space — explore my video projects, learn a little about me, and let's create something together.</p><a class="btn" href="#projects">Explore My Projects ↓</a></div>
+</header>
+<section class="section reveal" id="about"><div class="eyebrow">A little introduction</div><h2>About Me</h2><div class="about-grid"><div class="profile-frame"><img src="profile.jpeg" alt="Varshini profile photo" onerror="this.style.display='none'"></div><div class="about-copy"><h3>Hey there! I'm Varshini ✨</h3><p>I'm a creative video editor who enjoys turning ideas and clips into engaging visual stories. Explore my work below, and use the chat button if you'd like to know more.</p><div class="chips"><span class="chip">Video Editing</span><span class="chip">Creative Storytelling</span><span class="chip">Transitions</span><span class="chip">Visual Effects</span></div><p style="font-size:.85rem">You can personalize this introduction later with your editing software, experience, and favourite editing style.</p></div></div></section>
+<section class="section reveal" id="projects"><div class="eyebrow">Selected work · 01—06</div><h2>My Video Projects</h2><p style="color:var(--muted);margin-top:-15px;margin-bottom:25px">Choose a project. Watch it expand into a cinematic player.</p><div class="projects">
+<button class="project" data-kind="file" data-src="project1.mp4"><span class="num">PROJECT 01</span><h3>Video Project 01</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="file" data-src="project2.mp4"><span class="num">PROJECT 02</span><h3>Video Project 02</h3><p>Click to open the video with a burst effect.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="LB4Ld54Sg1M"><span class="num">PROJECT 03</span><h3>Video Project 03</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="iv-gZHDrocs"><span class="num">PROJECT 04</span><h3>Video Project 04</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="Agxm8gKRnnM"><span class="num">PROJECT 05</span><h3>Video Project 05</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+<button class="project" data-kind="youtube" data-src="uTHN7moHMYs"><span class="num">PROJECT 06</span><h3>Video Project 06</h3><p>Opens your hosted video in a cinematic player.</p><span class="play">▶ Watch project</span></button>
+</div></section>
+<section class="section reveal" id="game"><div class="eyebrow">A little break</div><h2>Let's Work Together 🎮</h2><div class="glass game-wrap"><canvas class="game-board" id="gameCanvas" width="520" height="520" aria-label="Snake game"></canvas><div class="game-info"><h3>Neon Snake</h3><p>Eat the glowing balls, grow your snake, and beat your high score!</p><p>Score: <strong id="score">0</strong> &nbsp; Best: <strong id="best">0</strong></p><button class="btn" id="startGame">Start / Restart</button><div class="game-controls"><button data-dir="up">▲</button><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div><p style="font-size:.82rem">Laptop: use arrow keys or WASD. Mobile: use the direction buttons.</p><p id="gameMessage">Press Start to play.</p></div></div></section>
+<footer id="contact"><div class="eyebrow">Have a project in mind?</div><h2>Let's Create Together.</h2><p>I'd love to hear about your ideas.</p><a class="btn" href="mailto:yourmail@example.com">Contact Me</a><p style="font-size:.78rem;margin-top:25px">Replace yourmail@example.com with your email address before publishing.</p></footer>
+<div id="videoModal" role="dialog" aria-modal="true" aria-label="Project video"><div id="videoBox"><button id="closeVideo" aria-label="Close video">×</button><div id="videoContent"></div></div></div>
+<button class="chat-launch" id="chatLaunch" aria-label="Open chatbot">✦</button>
+<div class="chat" id="chat"><div class="chat-head">Varshini's Portfolio Assistant <span style="float:right;cursor:pointer" id="chatClose">×</span></div><div class="chat-body" id="chatBody"><div class="msg bot">Hi! I'm the portfolio assistant. Ask me about Varshini's portfolio, projects, or how to get in touch. ✨</div></div><form class="chat-form" id="chatForm"><input id="chatInput" placeholder="Ask me something..." autocomplete="off"><button>Send</button></form></div>
+<script>
+// Floating particles
+const pc=document.getElementById('particles'),pctx=pc.getContext('2d');let dots=[];
+function resizeP(){pc.width=innerWidth;pc.height=innerHeight;dots=Array.from({length:65},()=>({x:Math.random()*pc.width,y:Math.random()*pc.height,r:Math.random()*2+0.5,v:Math.random()*.45+.12}))}
+function drawP(){pctx.clearRect(0,0,pc.width,pc.height);dots.forEach(d=>{d.y-=d.v;if(d.y<0){d.y=pc.height;d.x=Math.random()*pc.width}pctx.beginPath();pctx.arc(d.x,d.y,d.r,0,Math.PI*2);pctx.fillStyle='rgba(210,160,255,.7)';pctx.fill()});requestAnimationFrame(drawP)}addEventListener('resize',resizeP);resizeP();drawP();
+// Scroll reveal
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+// Video explosion modal
+const modal=document.getElementById('videoModal'),content=document.getElementById('videoContent');
+document.querySelectorAll('.project').forEach(card=>card.addEventListener('click',()=>{const burst=document.createElement('div');burst.className='burst';document.body.appendChild(burst);setTimeout(()=>burst.remove(),600);const kind=card.dataset.kind,src=card.dataset.src;content.innerHTML=kind==='file'?`<video controls autoplay playsinline src="${src}">Your browser does not support video.</video>`:`<iframe src="https://www.youtube-nocookie.com/embed/${src}?autoplay=1&rel=0" title="Project video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;modal.classList.add('show')}));
+function closeVideo(){modal.classList.remove('show');content.innerHTML=''}document.getElementById('closeVideo').onclick=closeVideo;modal.addEventListener('click',e=>{if(e.target===modal)closeVideo()});addEventListener('keydown',e=>{if(e.key==='Escape')closeVideo()});
+// FAQ chatbot (offline scripted replies; not an AI service)
+const chat=document.getElementById('chat'),chatBody=document.getElementById('chatBody');document.getElementById('chatLaunch').onclick=()=>chat.classList.toggle('open');document.getElementById('chatClose').onclick=()=>chat.classList.remove('open');
+function reply(q){q=q.toLowerCase();if(q.includes('project')||q.includes('work')||q.includes('video'))return 'You can explore all six projects in the My Video Projects section. Select a project card to play its video.';if(q.includes('about')||q.includes('who')||q.includes('varshini'))return "Varshini is a creative video editor. This portfolio is a place to explore her work and creative interests.";if(q.includes('skill')||q.includes('edit'))return 'The About Me section highlights video editing, creative storytelling, transitions and visual effects. More details can be added to the profile.';if(q.includes('contact')||q.includes('email')||q.includes('hire'))return 'Please use the Contact Me button at the bottom of the portfolio to get in touch.';return "Thanks for your question! I can answer about the portfolio, projects, editing skills, and contact details. For anything else, please use the Contact Me section."}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;const u=document.createElement('div');u.className='msg user';u.textContent=q;chatBody.appendChild(u);const b=document.createElement('div');b.className='msg bot';b.textContent=reply(q);chatBody.appendChild(b);input.value='';chatBody.scrollTop=chatBody.scrollHeight});
+// Snake game
+const gc=document.getElementById('gameCanvas'),g=gc.getContext('2d'),N=20,C=26;let snake,food,dir,nextDir,score,running=false,loop=null,best=Number(localStorage.getItem('varshiniSnakeBest')||0);document.getElementById('best').textContent=best;
+function placeFood(){do{food={x:Math.floor(Math.random()*N),y:Math.floor(Math.random()*N)}}while(snake.some(s=>s.x===food.x&&s.y===food.y))}
+function resetGame(){snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];dir={x:1,y:0};nextDir=dir;score=0;document.getElementById('score').textContent=score;placeFood();running=true;document.getElementById('gameMessage').textContent='Go! Eat the glowing balls.';if(loop)clearInterval(loop);loop=setInterval(tick,115);paint()}
+function paint(){g.fillStyle='#080d17';g.fillRect(0,0,520,520);g.strokeStyle='#172238';g.lineWidth=1;for(let i=0;i<=N;i++){g.beginPath();g.moveTo(i*C,0);g.lineTo(i*C,520);g.stroke();g.beginPath();g.moveTo(0,i*C);g.lineTo(520,i*C);g.stroke()}if(food){g.shadowBlur=18;g.shadowColor='#f472b6';g.fillStyle='#f472b6';g.beginPath();g.arc(food.x*C+C/2,food.y*C+C/2,9,0,Math.PI*2);g.fill()}snake.forEach((s,i)=>{g.shadowBlur=14;g.shadowColor=i?'#a855f7':'#67e8f9';g.fillStyle=i?'#a855f7':'#67e8f9';g.beginPath();g.roundRect(s.x*C+3,s.y*C+3,C-6,C-6,7);g.fill()});g.shadowBlur=0}
+function tick(){dir=nextDir;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};if(head.x<0||head.y<0||head.x>=N||head.y>=N||snake.some((s,i)=>i>0&&s.x===head.x&&s.y===head.y)){running=false;clearInterval(loop);document.getElementById('gameMessage').textContent='Game over! Press Start / Restart to play again.';return}snake.unshift(head);if(head.x===food.x&&head.y===food.y){score++;document.getElementById('score').textContent=score;if(score>best){best=score;localStorage.setItem('varshiniSnakeBest',best);document.getElementById('best').textContent=best}placeFood()}else snake.pop();paint()}
+function setDir(d){const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};const n=map[d];if(n&&!(n.x===-dir.x&&n.y===-dir.y))nextDir=n}
+document.getElementById('startGame').onclick=resetGame;document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>setDir(b.dataset.dir));addEventListener('keydown',e=>{const m={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};if(m[e.key]){setDir(m[e.key]);if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault()}});snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];food={x:14,y:10};paint();
+</script>
+</body>
+</html>v
