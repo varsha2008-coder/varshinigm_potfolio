@@ -105,4 +105,43 @@ addEventListener('keydown',e=>{if(e.key==='Escape'){closeVideo();if(typeof toggl
 const contactModal=document.getElementById('contactModal');
 document.getElementById('contactOpen').addEventListener('click',()=>{
  contactModal.classList.add('show');
- for(let i=0;i<7;i++){const t=document.createElement('
+ for(let i=0;i<7;i++){const t=document.createElement('span');t.className='thumb-float';t.textContent='👍';t.style.left=(18+Math.random()*64)+'%';t.style.top=(58+Math.random()*25)+'%';t.style.setProperty('--dx',(Math.random()*150-75)+'px');document.body.appendChild(t);setTimeout(()=>t.remove(),1900);}
+});
+document.getElementById('contactClose').addEventListener('click',()=>contactModal.classList.remove('show'));
+contactModal.addEventListener('click',e=>{if(e.target===contactModal)contactModal.classList.remove('show')});
+
+// FAQ chatbot (offline scripted replies; not an AI service)
+const chat=document.getElementById('chat'),chatBody=document.getElementById('chatBody');
+const chatLaunch=document.getElementById('chatLaunch'),chatClose=document.getElementById('chatClose');
+function toggleChat(force){const shouldOpen=typeof force==='boolean'?force:!chat.classList.contains('open');chat.classList.toggle('open',shouldOpen);chatLaunch.setAttribute('aria-expanded',String(shouldOpen));}
+chatLaunch.addEventListener('click',()=>toggleChat());chatClose.addEventListener('click',()=>toggleChat(false));
+function reply(q){q=q.toLowerCase();
+ if(q.includes('project')||q.includes('work')||q.includes('video'))return 'You can explore all six projects in the My Video Projects section. Select any project card to open its video player.';
+ if(q.includes('about')||q.includes('who')||q.includes('varshini')||q.includes('introduce'))return "Varshini is a creative video editor who enjoys turning ideas and clips into visual stories. You can explore her six projects here.";
+ if(q.includes('skill')||q.includes('edit')||q.includes('software')||q.includes('tool'))return 'The portfolio highlights video editing, creative storytelling, transitions and visual effects. The exact software and tools can be added to the About Me section.';
+ if(q.includes('contact')||q.includes('email')||q.includes('hire')||q.includes('collaborat'))return 'You can reach Varshini using the Contact Me button at the bottom of this portfolio.';
+ if(q.includes('hello')||q.includes('hi')||q.includes('hey'))return 'Hello! 😊 Ask me about Varshini, her video projects, editing skills, or how to contact her.';
+ return 'Thanks for your question! I can help with information about Varshini, her six video projects, editing skills, and contact details. Try asking: “Tell me about your projects”.'
+}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput'),q=input.value.trim();if(!q)return;const u=document.createElement('div');u.className='msg user';u.textContent=q;chatBody.appendChild(u);const b=document.createElement('div');b.className='msg bot';b.textContent=reply(q);chatBody.appendChild(b);input.value='';chatBody.scrollTop=chatBody.scrollHeight});
+// Snake game
+const gc=document.getElementById('gameCanvas');let g=null;try{g=gc.getContext('2d')}catch(err){}const N=20,C=26;let snake,food,dir,nextDir,score,running=false,loop=null;let best=0;try{best=Number(localStorage.getItem('varshiniSnakeBest')||0)}catch(err){}document.getElementById('best').textContent=best;
+function placeFood(){do{food={x:Math.floor(Math.random()*N),y:Math.floor(Math.random()*N)}}while(snake.some(s=>s.x===food.x&&s.y===food.y))}
+function resetGame(){snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];dir={x:1,y:0};nextDir=dir;score=0;document.getElementById('score').textContent=score;placeFood();running=true;document.getElementById('gameMessage').textContent='Go! Eat the glowing balls. Snake speed is set to a calmer pace.';if(loop)clearInterval(loop);loop=setInterval(tick,190);paint()}
+function paint(){
+ if(!g){document.getElementById('gameMessage').textContent='Your browser cannot display the game canvas. Please open this portfolio in Chrome or another modern browser.';return;}
+ g.clearRect(0,0,520,520);g.fillStyle='#080d17';g.fillRect(0,0,520,520);
+ g.strokeStyle='#24314a';g.lineWidth=1;
+ for(let i=0;i<=N;i++){g.beginPath();g.moveTo(i*C,0);g.lineTo(i*C,520);g.stroke();g.beginPath();g.moveTo(0,i*C);g.lineTo(520,i*C);g.stroke()}
+ if(food){g.save();g.shadowBlur=20;g.shadowColor='#ff4fa3';g.fillStyle='#ff70b7';g.beginPath();g.arc(food.x*C+C/2,food.y*C+C/2,10,0,Math.PI*2);g.fill();g.restore()}
+ snake.forEach((s,i)=>{g.save();g.shadowBlur=16;g.shadowColor=i?'#a855f7':'#67e8f9';g.fillStyle=i?'#a855f7':'#67e8f9';
+   const x=s.x*C+3,y=s.y*C+3,w=C-6,h=C-6,r=6;
+   g.beginPath();g.moveTo(x+r,y);g.lineTo(x+w-r,y);g.quadraticCurveTo(x+w,y,x+w,y+r);g.lineTo(x+w,y+h-r);g.quadraticCurveTo(x+w,y+h,x+w-r,y+h);g.lineTo(x+r,y+h);g.quadraticCurveTo(x,y+h,x,y+h-r);g.lineTo(x,y+r);g.quadraticCurveTo(x,y,x+r,y);g.closePath();g.fill();g.restore()
+ });g.shadowBlur=0
+}
+function tick(){dir=nextDir;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};if(head.x<0||head.y<0||head.x>=N||head.y>=N||snake.some((s,i)=>i>0&&s.x===head.x&&s.y===head.y)){running=false;clearInterval(loop);document.getElementById('gameMessage').textContent='Game over! Press Start / Restart to play again.';return}snake.unshift(head);if(head.x===food.x&&head.y===food.y){score++;document.getElementById('score').textContent=score;if(score>best){best=score;try{localStorage.setItem('varshiniSnakeBest',best)}catch(err){}document.getElementById('best').textContent=best}placeFood()}else snake.pop();paint()}
+function setDir(d){const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};const n=map[d];if(n&&!(n.x===-dir.x&&n.y===-dir.y))nextDir=n}
+document.getElementById('startGame').onclick=resetGame;document.querySelectorAll('[data-dir]').forEach(b=>b.onclick=()=>setDir(b.dataset.dir));addEventListener('keydown',e=>{const m={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};if(m[e.key]){setDir(m[e.key]);if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))e.preventDefault()}});snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];food={x:14,y:10};paint();
+</script>
+</body>
+</html>
